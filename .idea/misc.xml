@@ -3,7 +3,4 @@
   <component name="ProjectRootManager" version="2">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
-  <component name="TerraformProjectSettings">
-    <option name="toolPath" value="/usr/local/bin/terraform" />
-  </component>
 </project>
