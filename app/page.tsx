@@ -1,7 +1,19 @@
-export default function Home() {
+import Hero from "@/components/home/Hero";
+import Camp from "@/components/home/Camp";
+import Guide from "@/components/home/Guide";
+import Features from "@/components/home/Features";
+import GetApp from "@/components/home/GetApp";
+
+const Home = () => {
   return (
-      <h1 className="text-bold text-teal-500 text-2xl">
-        Hello World
-      </h1>
+      <>
+          <Hero />
+          {/*<Camp/>*/}
+          {/*<Guide/>*/}
+          {/*<Features/>*/}
+          {/*<GetApp/>*/}
+      </>
   );
 }
+
+export default Home;
